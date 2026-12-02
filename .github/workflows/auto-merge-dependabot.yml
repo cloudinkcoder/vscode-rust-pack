@@ -16,8 +16,8 @@ jobs:
     #   github.triggering_actor == 'dependabot[bot]' ||
     #   github.event.pull_request.user.login == 'dependabot[bot]'
     #
-    # github.actor 代表最初触发事件的用户 (如果手动触发工作流，则为手动触发的用户)
-    # github.triggering_actor 代表触发工作流的用户 (如果手动触发工作流，则不变)
+    # github.actor 代表最初触发事件的用户 (如果手动触发工作流, 则为手动触发的用户)
+    # github.triggering_actor 代表触发工作流的用户 (如果手动触发工作流, 则不变)
     # github.event.pull_request.user.login 代表 PR 的创建者
     steps:
       - name: Approve PR
